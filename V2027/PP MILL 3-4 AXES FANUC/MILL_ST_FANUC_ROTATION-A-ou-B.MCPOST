@@ -302,7 +302,7 @@ affiche_num_op_MC       = 2 # affiche le numéro de l'OP Masctercam extraite
                                 # 1 = depuis la DLL
                                 # 2 = prmcode$
 
-affiche_type_op_MC        = 1        # affiche le type de l'opération MC
+affiche_type_op_MC      = 1 # affiche le type de l'opération MC
 
 groupe_descripteur      = 0 # Affiche en ENTETE 0 = NON
                                 # 1 Nom de la Machine
@@ -311,7 +311,7 @@ groupe_descripteur      = 0 # Affiche en ENTETE 0 = NON
                                 # 4 Descripteur de fichier
                                 # 5 Les 4
 
-nom_programmeur_PC         = 0 # Affiche le nom du programmeur
+nom_programmeur_PC      = 0 # Affiche le nom du programmeur
                                 # 1 = Nom du programmeur
                                 # 2 = Non de l'ORDI
                                 # 3 = Les deux
@@ -322,30 +322,30 @@ type_dec_4x_percage     = 0 # Type de gestion du perçage 4/5 axes
 
 block_form              = 1 # Sortie du TYPE de BRUT et DIMENSIONS
 
-G02_4_arc_3D            = 1 # 1 = Activation reconstruction ARC 3D / sortie G02.4
-                              # 0 = Desactivation / sortie G1 classique
+G02_4_arc_3D            = 0 # 1 = Activation reconstruction ARC 3D / sortie G02.4
+                              	# 0 = Desactivation / sortie G1 classique
 
-convoyeur                = 1 #
+convoyeur               = 1 #
 
-compteur_pieces            = 1    #
+compteur_pieces         = 1 #
 
-percages_formats_Q        = 1    #Format d'affichage pour Q
+percages_formats_Q      = 1 #Format d'affichage pour Q
                                 # 1 = Q --> 1.234 mm
                                 # 2 = Q --> 10
                                 # 3 = Q --> 100
                                 # 4 = Q --> 1234
 
-dwell_tempo                = 1 # Format pour les temporisations
-                                # 1 = G4 X
-                                # 2 = G4 U
-                                # 3 = G4 P
+dwell_tempo             = 1 # Format pour les temporisations
+	                            # 1 = G4 X
+	                            # 2 = G4 U
+	                            # 3 = G4 P
 
-type_avance                = 0 # Type d'avance
+type_avance             = 0 # Type d'avance
                                 # 0 = G94 mm/mn
                                 # 1 = G94 force l'affichage
                                 # 2 = G95 mm/tour de broche
 
-fmt_pas_tap                = 1    # Format d'affichage du pas
+fmt_pas_tap             = 1    # Format d'affichage du pas
                                 # 0 = 1.    (1mm)
                                 # 1 = 1000
 
@@ -8032,16 +8032,16 @@ snom_porte_outil : ""
 snom_assemblage_outil_porte_outil : ""
 sposi_porte_out_def : "Porte"   # string test prEsence "porte outil par dEfaut"
 fmt       7 posi_porte_out_defaut
-fmt     2 long_smanu
+fmt       2 long_smanu
 fmt       2 longsmand
 fmt       5 paramT1               # N° outil
 fmt       5 paramT2               # Type d'outil
 fmt       5 paramT3               # Matiere de l'outil 1=Rapide 2=carbure 3=carbure revetu 4=cermet 5=borzon
 fmt       5 paramT4               # Type de rayon de bout 0=aucun 1=torique 2=spherique
-fmt "D=" 3 paramT5              # Diametre
-fmt "R=" 3 paramT6              # Rayon de bout
-fmt "P=" 3 paramT7              # PAS / Nombre de filet par mm
-fmt "A=" 3 paramT8              # Angle de bout
+fmt "D="  3 paramT5              # Diametre
+fmt "R="  3 paramT6              # Rayon de bout
+fmt "P="  3 paramT7              # PAS / Nombre de filet par mm
+fmt "A="  3 paramT8              # Angle de bout
 fmt       5 paramT9               # N° de correcteur de rayon
 fmt       5 paramT10              # N° de correcteur de longeur
 fmt       3 paramT11              # Avance travail
