@@ -371,12 +371,12 @@ type_arc_rayon		: 0			# 0 = Sortie R
 									# CR=+45	<= 180°
 									# CR=-45 	> 180°
 
-CIP_arc_3D         = 1         # 1 = Activation reconstruction ARC 3D / sortie CIP
+CIP_arc_3D         	= 0         # 1 = Activation reconstruction ARC 3D / sortie CIP
                                 # 0 = Desactivation / sortie G1 classique
 
-convoyeur           = 1 	#
+convoyeur       	= 1 		#
 
-compteur_pieces     = 1    	#
+compteur_pieces     = 1    		#
 
 # **** OPTIONS MACHINE ****
 #string de reference   12-11-10-987654321
